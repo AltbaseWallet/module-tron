@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "abiVersion": 1,
+  "id": "tron",
+  "name": "Tron",
+  "ticker": "TRX",
+  "version": "0.1.5",
+  "kind": "account",
+  "networkId": "tron-mainnet",
+  "decimals": 6,
+  "capabilities": [
+    "derive",
+    "validate",
+    "snapshot",
+    "nodeRequest",
+    "assets",
+    "importAsset",
+    "setAssetVisibility",
+    "prepareTransfer",
+    "send"
+  ],
+  "runtime": {
+    "type": "javascript",
+    "entry": "load.cjs",
+    "binaryPlatforms": {
+      "linux-x64": "altbase_tron.so",
+      "win32-x64": "altbase_tron.dll"
+    }
+  },
+  "icon": "icon.png"
+}
