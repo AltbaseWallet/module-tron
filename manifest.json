@@ -4,7 +4,7 @@
   "id": "tron",
   "name": "Tron",
   "ticker": "TRX",
-  "version": "0.1.5",
+  "version": "0.1.8",
   "kind": "account",
   "networkId": "tron-mainnet",
   "decimals": 6,
