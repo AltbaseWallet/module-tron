@@ -24,7 +24,9 @@
     "entry": "load.cjs",
     "binaryPlatforms": {
       "linux-x64": "altbase_tron.so",
-      "win32-x64": "altbase_tron.dll"
+      "win32-x64": "altbase_tron.dll",
+      "darwin-x64": "altbase_tron.dylib",
+      "darwin-arm64": "altbase_tron.dylib"
     }
   },
   "icon": "icon.png"
